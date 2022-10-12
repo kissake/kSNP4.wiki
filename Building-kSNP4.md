@@ -2,6 +2,8 @@
 
 You may find that you can build this software from source using the following instructions.  This is not finished / released software, and if anything breaks, you get to keep both pieces.
 
+If you have the build requirements satisfied, you should be able to run this software from source; it is just a bunch of shell, python and perl scripts after all.  That said, that use isn't supported, as the focus has been on portability and end-user ease-of-use / install, so the instructions below will generate binary executables and scripts that are quite platform-independent (no python, perl, or shell script features that require additional installs from a base OS install) on Linux.
+
 The output of this process is multifold:
 * A 'binaries' subdirectory with files that should be portable to systems that don't have anywhere near the setup required for the build system described below.
 * A file named kSNP4.zip that has those binaries packaged with an installer.
@@ -18,6 +20,10 @@ Some of the binary software for the binary distribution comes from other sources
 Where possible I have tried to make it possible to build these binaries from their corresponding source, but that's a slightly hairier problem and hasn't been the focus.
 
 ## Ubuntu 16.04
+
+The biggest challenge of this platform is the need for a specific version of pip3 (builtin python is 3.5, and pip version 21.0 dropped support for python 3.5).  Beyond that, the build of Perl Bio::<thing> related code is quite time consuming.
+
+This is a solid platform to build from if you want compatibility across a wide range of future Linuxes.
 
 ### Ubuntu 16.04 base software / versions (fully patched):
 * perl: 5.22.1
