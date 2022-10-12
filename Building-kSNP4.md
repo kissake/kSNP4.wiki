@@ -19,18 +19,18 @@ Some of the binary software for the binary distribution comes from other sources
 
 Where possible I have tried to make it possible to build these binaries from their corresponding source, but that's a slightly hairier problem and hasn't been the focus.
 
-## Ubuntu 16.04
+# Ubuntu 16.04
 
 The biggest challenge of this platform is the need for a specific version of pip3 (builtin python is 3.5, and pip version 21.0 dropped support for python 3.5).  Beyond that, the build of Perl Bio::<thing> related code is quite time consuming.
 
 This is a solid platform to build from if you want compatibility across a wide range of future Linuxes.
 
-### Ubuntu 16.04 base software / versions (fully patched):
+## Ubuntu 16.04 base software / versions (fully patched):
 * perl: 5.22.1
 * python3: 3.5.2
 * openssl: 1.0.2g
 
-### Ubuntu 16.04 install additional setup:
+## Ubuntu 16.04 install additional setup:
 
 `sudo apt-get install python3-biopython python3-pip bioperl libperl-dev git curl`
 
@@ -53,7 +53,7 @@ This is a solid platform to build from if you want compatibility across a wide r
 `sudo cpan install pp`
 
 
-### Instructions to build once the OS is configured to support building:
+## Instructions to build once the OS is configured to support building:
 
 `git clone https://github.com/kissake/kSNP4/`
 
@@ -63,14 +63,14 @@ This is a solid platform to build from if you want compatibility across a wide r
 
 
 
-## Ubuntu 22.04:
+# Ubuntu 22.04:
 
-### Ubuntu 22.04 base software / versions (fully patched):
+## Ubuntu 22.04 base software / versions (fully patched):
 * perl: 5.34.0
 * python3: 3.10.4
 * openssl: 3.0.2
 
-### Ubuntu 22.04 install additional setup:
+## Ubuntu 22.04 install additional setup:
 `sudo apt-get install python3-biopython python3-pip bioperl libperl-dev git curl`
 
 `sudo -H pip3 install PyInstaller`
@@ -90,7 +90,7 @@ This is a solid platform to build from if you want compatibility across a wide r
 `sudo cpan install pp`
 
 
-### Instructions to build once the OS is configured to support building:
+## Instructions to build once the OS is configured to support building:
 
 `git clone https://github.com/kissake/kSNP4/`
 
