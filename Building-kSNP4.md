@@ -38,19 +38,13 @@ This is a solid platform to build from if you want compatibility across a wide r
 
 `sudo -H pip3 install PyInstaller`
 
-`sudo cpan install LWP::Simple`
+Note that a bunch of windows will probably pop up when pp is being installed.  This command takes some time to install all of these modules.
 
-`sudo cpan install Getopt::ArgvFile`
+`sudo cpan install LWP::Simple Getopt::ArgvFile Module::ScanDeps Statistics::Distributions Net::FTP::Tiny pp` 
 
-`sudo cpan install Module::ScanDeps`
+By contrast, this install takes forever.
 
-`sudo cpan install Statistics::Distributions`
-
-`sudo cpan install Bio::Phylo::Forest # This takes FOREVER.`
-
-`sudo cpan install Net::FTP::Tiny`
-
-`sudo cpan install pp`
+`sudo cpan install Bio::Phylo::Forest`
 
 
 ## Instructions to build once the OS is configured to support building:
