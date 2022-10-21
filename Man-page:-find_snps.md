@@ -63,7 +63,7 @@ The actual limits imposed by your operating system may well be configurable in o
 
 This program will hold all potential SNPs in memory, which means that the memory usage is likely proportional to the total number of unique kmers within all genome files provided on the commandline.
 
-This program will perform sub-optimially if there is not enough memory and some of the used memory is paged out to disk (swapped out).
+This program will perform sub-optimally if there is not enough memory and some of the used memory is paged out to disk (swapped out).
 
 If you observe swapping or particularly poor performance of this program, you may try using smaller kmer partitions (see **[Kmer Filtering](https://github.com/kissake/kSNP4/wiki/Manual-pages#kmer-filtering--partitioning)** above)
 
@@ -77,4 +77,4 @@ If you observe swapping or particularly poor performance of this program, you ma
 * kSNP4
 * ulimit
 * get_filtered_kmers
-* partition_kmers
+* [partitionKmers](https://github.com/kissake/kSNP4/wiki/Man-page:-partitionKmers)
