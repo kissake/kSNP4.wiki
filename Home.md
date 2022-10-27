@@ -1,5 +1,9 @@
 # Welcome!
 
-This is the working repository for developing the next version of kSNP, kSNP4.0.
+This is the working repository for developing the next version of kSNP.
 
-This software is currently in an alpha stage of development, and in source-code form .  It might work for you, but probably not.  If you want this functionality, you should download the published and well documented current version on SourceForge here: [https://sourceforge.net/projects/ksnp/](https://sourceforge.net/projects/ksnp/)
+kSNP4.0 has been released on SourceForge here: [https://sourceforge.net/projects/ksnp/](https://sourceforge.net/projects/ksnp/)
+
+kSNP4.0 offers some significant enhancements, primarily in the form of performance (it should be _much_ faster).
+
+The software hosted here is in development, and in source-code form.  It might work for you, but probably not.
