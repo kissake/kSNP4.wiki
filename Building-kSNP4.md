@@ -128,6 +128,8 @@ Put another way:  If you find yourself trying to do this, think for a minute abo
 
 ### OpenSSL
 
+This is required
+
 `cd /tmp/build`
 
 `tar -xzf ~/Downloads/openssl-1.1.1q.tar.gz`
@@ -151,7 +153,9 @@ Put another way:  If you find yourself trying to do this, think for a minute abo
 
 `cd Python-3.8.15`
 
-`./configure --prefix=/tmp/build --enable-optimizations --with-openssl=/tmp/build`
+The --enable-shared option is maybe important for PyInstaller later, --with-openssl is to permit this Python to interact with the OpenSSL built earlier, and --enable-optimizations is just for giggles.  Don't use --enable-framework; it isn't appropriate for an isolated build, and it is in conflict with --enable-shared. 
+
+`./configure --prefix=/tmp/build --enable-optimizations --with-openssl=/tmp/build --enable-shared` 
 
 `make`
 
@@ -184,6 +188,11 @@ First, set the path so that you can access the new software:
 
 `export "PATH=/tmp/build:${PATH}"`
 
+And then the LD_LIBRARY_PATH so that software can load the correct libraries:
+
+`export LD_LIBRARY_PATH=/tmp/build/lib`
+
+
 ### Python pip
 
 Note that PyInstaller is only required to build binary versions of the kSNP4 scripts; you don't need it to run them.
@@ -210,6 +219,8 @@ Note that pp is only required to build binary versions of the kSNP4 scripts; you
 `cd kSNP4--`
 
 To some extent, you could be done here; you just need to make sure the first line of each script references the correct perl and python.  The rest of this is just designed to build binaries so you don't have to think about which perl or python is in your path, and which is first, etc.
+
+So, let's carry on...
 
 `make`
 
