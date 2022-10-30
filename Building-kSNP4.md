@@ -186,19 +186,32 @@ First, set the path so that you can access the new software:
 
 ### Python pip
 
-Probably need to install BioPython too...
+Note that PyInstaller is only required to build binary versions of the kSNP4 scripts; you don't need it to run them.
 
 `pip3 install PyInstaller`
 
+`pip3 install Bio`
+
 ### Perl CPAN
 
-Note that these commands do NOT need to be run as root; sudo is not used.
+Note that pp is only required to build binary versions of the kSNP4 scripts; you don't need it to run them.
 
 `cpan install LWP::Simple Getopt::ArgvFile Module::ScanDeps Statistics::Distributions Net::FTP::Tiny pp`
 
 `cpan install Bio::Phylo::Forest`
 
+`cpan install Bio::TreeIO`
 
+
+## The good stuff: kSNP4
+
+`unzip ~/Downloads/kSNP4--.zip`
+
+`cd kSNP4--`
+
+To some extent, you could be done here; you just need to make sure the first line of each script references the correct perl and python.  The rest of this is just designed to build binaries so you don't have to think about which perl or python is in your path, and which is first, etc.
+
+`make`
 
 
 
