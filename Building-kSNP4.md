@@ -92,6 +92,93 @@ By contrast, this install takes forever.
 
 `make`
 
+# Mac OS Sierra, x86_64 CPU
+
+This info is presented both FYI, and as a somewhat extreme and contrived example.  I got this to work on a specific machine for some definition of work, and some definition of machine (where that definition includes the word "old").
+
+Contrivances:  
+ * This isn't my personal machine, so I've decided to work in a temporary directory where possible.  You will need to be able to compile things like Perl and Python, so there might be some further baseline (like XCode?) required to move very far.
+
+ * This setup is designed to permit building a binary executable for the various kSNP4 components.  The intention is that these executables function on the platform it is built on, and possibly other related platforms.
+
+Reasons you might choose to take steps like this:
+ * Wanting to have a highly controlled / stable build platform
+ * There isn't a compatible binary Python or Perl already installed on your system, and you can't install one systemwide yourself (not enough privileges)
+ * You want to build binaries of the Perl and Python executables, rather than run them from source.
+ * Masochism?
+
+The Python and Perl code in kSNP4 is pretty flexible; the only issue I've repeatedly observed is related to which version of Python (3 vs. 2) is used, which depends on which versions of Python are installed, and how they are called.  Sadly there are platforms where version 3 is referenced as python, and others where it is not available as python (either because it is version 2 (older OSes), or out of stoic correctness (Debian)).
+
+Put another way:  If you find yourself trying to do this, think for a minute about the life choices that led you to this place, and then...
+
+## Download the software you'll need:
+
+* Python: [3.8.15](https://www.python.org/ftp/python/3.8.15/Python-3.8.15.tgz)
+* Perl: [5.36.0](https://www.cpan.org/src/5.0/perl-5.36.0.tar.gz)
+* kSNP4: [Latest / tip](https://github.com/kissake/kSNP4/archive/refs/heads/@.zip)
+* OpenSSL: [1.1.1q](https://www.openssl.org/source/openssl-1.1.1q.tar.gz) (this Mac comes with 0.9.8, which is too old for this Python)
+* (Default / builtin bash is fine)
+
+
+## Build the scripting languages
+
+`mkdir /tmp/build`
+
+`cd /tmp/build`
+
+### OpenSSL
+
+`cd /tmp/build`
+
+`tar -xzf ~/Downloads/openssl-1.1.1q.tar.gz`
+
+`cd openssl-1.1.1q`
+
+`./config --prefix=/tmp/build`
+
+`make`
+
+`make install`
+
+`cd ..`
+
+
+### Python
+
+`cd /tmp/build`
+
+`tar -xzf ~/Downloads/Python-3.8.15.tgz`
+
+`cd Python-3.8.15`
+
+`./configure --prefix=/tmp/build --enable-optimizations --with-openssl=/tmp/build`
+
+`make`
+
+`make install`
+
+`cd ..`
+
+### Perl
+
+`cd /tmp/build`
+
+`tar -xzf ~/Downloads/perl-5.36.0.tar.gz`
+
+`cd perl-5.36.0`
+
+`./Configure -Dprefix=/tmp/build -d`
+
+ * Press enter when prompted.
+
+`make`
+
+`make test`
+
+`make install`
+
+
+
 
 
 
