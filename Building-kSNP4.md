@@ -173,12 +173,16 @@ Put another way:  If you find yourself trying to do this, think for a minute abo
 
 `make`
 
-`make test`
+`make test` (takes a while)
 
 `make install`
 
 
+## Install the support modules that kSNP4 needs
 
+### Python pip
+
+### Perl CPAN
 
 
 
