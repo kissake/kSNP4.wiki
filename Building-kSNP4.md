@@ -180,10 +180,23 @@ Put another way:  If you find yourself trying to do this, think for a minute abo
 
 ## Install the support modules that kSNP4 needs
 
+First, set the path so that you can access the new software:
+
+`export "PATH=/tmp/build:${PATH}"`
+
 ### Python pip
+
+Probably need to install BioPython too...
+
+`pip3 install PyInstaller`
 
 ### Perl CPAN
 
+Note that these commands do NOT need to be run as root; sudo is not used.
+
+`cpan install LWP::Simple Getopt::ArgvFile Module::ScanDeps Statistics::Distributions Net::FTP::Tiny pp`
+
+`cpan install Bio::Phylo::Forest`
 
 
 
